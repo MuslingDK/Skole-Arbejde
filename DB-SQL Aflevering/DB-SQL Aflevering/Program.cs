@@ -10,6 +10,9 @@ namespace DB_SQL_Aflevering
     {
         static void Main(string[] args)
         {
+
+
+
         }
     }
 }
